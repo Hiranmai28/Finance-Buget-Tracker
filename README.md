@@ -2,7 +2,7 @@
 
 A Power BI-style personal finance dashboard built **in Python only**:
 one `app.py`, with Streamlit + Plotly + pandas. No separate HTML, CSS,
-or JavaScript files — Streamlit renders the page from the Python code.
+or JavaScript files, Streamlit renders the page from the Python code.
 
 **The data in this repo is synthetic sample data** (`sample_data.json`,
 generated for this portfolio demo). It is not real spending. The private
@@ -10,6 +10,8 @@ version loads the author's real Splitwise data from a local `data.json`
 that is git-ignored and is not committed here.
 
 This is how the dashboard looks like: 
+
+Link - https://finance-buget-tracker.streamlit.app/
 
 ![Budget Tracker demo](preview.png)
 
